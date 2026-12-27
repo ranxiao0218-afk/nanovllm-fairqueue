@@ -1,0 +1,506 @@
+{
+  "stream": {
+    "config": {
+      "max_num_seqs": 4,
+      "max_num_batched_tokens": 32,
+      "kvcache_block_size": 8,
+      "num_kvcache_blocks": 512,
+      "eos": -1
+    },
+    "requests": [
+      {
+        "arrival": 0,
+        "prompt": 8,
+        "output": 20,
+        "namespace": "demo",
+        "shared_prefix": 0
+      },
+      {
+        "arrival": 1,
+        "prompt": 64,
+        "output": 8,
+        "namespace": "demo",
+        "shared_prefix": 0
+      },
+      {
+        "arrival": 2,
+        "prompt": 64,
+        "output": 8,
+        "namespace": "demo",
+        "shared_prefix": 0
+      },
+      {
+        "arrival": 3,
+        "prompt": 64,
+        "output": 8,
+        "namespace": "demo",
+        "shared_prefix": 0
+      },
+      {
+        "arrival": 4,
+        "prompt": 64,
+        "output": 8,
+        "namespace": "demo",
+        "shared_prefix": 0
+      },
+      {
+        "arrival": 5,
+        "prompt": 64,
+        "output": 8,
+        "namespace": "demo",
+        "shared_prefix": 0
+      },
+      {
+        "arrival": 6,
+        "prompt": 64,
+        "output": 8,
+        "namespace": "demo",
+        "shared_prefix": 0
+      },
+      {
+        "arrival": 7,
+        "prompt": 64,
+        "output": 8,
+        "namespace": "demo",
+        "shared_prefix": 0
+      },
+      {
+        "arrival": 8,
+        "prompt": 64,
+        "output": 8,
+        "namespace": "demo",
+        "shared_prefix": 0
+      },
+      {
+        "arrival": 9,
+        "prompt": 64,
+        "output": 8,
+        "namespace": "demo",
+        "shared_prefix": 0
+      },
+      {
+        "arrival": 10,
+        "prompt": 64,
+        "output": 8,
+        "namespace": "demo",
+        "shared_prefix": 0
+      },
+      {
+        "arrival": 11,
+        "prompt": 64,
+        "output": 8,
+        "namespace": "demo",
+        "shared_prefix": 0
+      },
+      {
+        "arrival": 12,
+        "prompt": 64,
+        "output": 8,
+        "namespace": "demo",
+        "shared_prefix": 0
+      },
+      {
+        "arrival": 13,
+        "prompt": 64,
+        "output": 8,
+        "namespace": "demo",
+        "shared_prefix": 0
+      },
+      {
+        "arrival": 14,
+        "prompt": 64,
+        "output": 8,
+        "namespace": "demo",
+        "shared_prefix": 0
+      },
+      {
+        "arrival": 15,
+        "prompt": 64,
+        "output": 8,
+        "namespace": "demo",
+        "shared_prefix": 0
+      },
+      {
+        "arrival": 16,
+        "prompt": 64,
+        "output": 8,
+        "namespace": "demo",
+        "shared_prefix": 0
+      },
+      {
+        "arrival": 17,
+        "prompt": 64,
+        "output": 8,
+        "namespace": "demo",
+        "shared_prefix": 0
+      },
+      {
+        "arrival": 18,
+        "prompt": 64,
+        "output": 8,
+        "namespace": "demo",
+        "shared_prefix": 0
+      },
+      {
+        "arrival": 19,
+        "prompt": 64,
+        "output": 8,
+        "namespace": "demo",
+        "shared_prefix": 0
+      },
+      {
+        "arrival": 20,
+        "prompt": 64,
+        "output": 8,
+        "namespace": "demo",
+        "shared_prefix": 0
+      },
+      {
+        "arrival": 21,
+        "prompt": 64,
+        "output": 8,
+        "namespace": "demo",
+        "shared_prefix": 0
+      },
+      {
+        "arrival": 22,
+        "prompt": 64,
+        "output": 8,
+        "namespace": "demo",
+        "shared_prefix": 0
+      },
+      {
+        "arrival": 23,
+        "prompt": 64,
+        "output": 8,
+        "namespace": "demo",
+        "shared_prefix": 0
+      },
+      {
+        "arrival": 24,
+        "prompt": 64,
+        "output": 8,
+        "namespace": "demo",
+        "shared_prefix": 0
+      }
+    ],
+    "metrics": {
+      "upstream": {
+        "ticks": 98,
+        "peak_blocks": 197,
+        "processed_tokens": 1731,
+        "preemptions": 0,
+        "p95_ttft": 24,
+        "p95_gap": 46,
+        "max_gap": 49,
+        "output_tokens": 212
+      },
+      "rotate": {
+        "ticks": 104,
+        "peak_blocks": 218,
+        "processed_tokens": 1731,
+        "preemptions": 0,
+        "p95_ttft": 24,
+        "p95_gap": 33,
+        "max_gap": 49,
+        "output_tokens": 212
+      },
+      "rotate+burst": {
+        "ticks": 98,
+        "peak_blocks": 171,
+        "processed_tokens": 1731,
+        "preemptions": 0,
+        "p95_ttft": 47,
+        "p95_gap": 12,
+        "max_gap": 14,
+        "output_tokens": 212
+      },
+      "reserve": {
+        "ticks": 98,
+        "peak_blocks": 171,
+        "processed_tokens": 1731,
+        "preemptions": 0,
+        "p95_ttft": 47,
+        "p95_gap": 12,
+        "max_gap": 14,
+        "output_tokens": 212
+      },
+      "fairqueue": {
+        "ticks": 98,
+        "peak_blocks": 171,
+        "processed_tokens": 1731,
+        "preemptions": 0,
+        "p95_ttft": 47,
+        "p95_gap": 12,
+        "max_gap": 14,
+        "output_tokens": 212
+      }
+    }
+  },
+  "pressure": {
+    "config": {
+      "max_num_seqs": 4,
+      "max_num_batched_tokens": 32,
+      "kvcache_block_size": 8,
+      "num_kvcache_blocks": 12,
+      "eos": -1
+    },
+    "requests": [
+      {
+        "arrival": 0,
+        "prompt": 16,
+        "output": 12,
+        "namespace": "demo",
+        "shared_prefix": 0
+      },
+      {
+        "arrival": 0,
+        "prompt": 16,
+        "output": 12,
+        "namespace": "demo",
+        "shared_prefix": 0
+      },
+      {
+        "arrival": 0,
+        "prompt": 16,
+        "output": 12,
+        "namespace": "demo",
+        "shared_prefix": 0
+      },
+      {
+        "arrival": 0,
+        "prompt": 16,
+        "output": 12,
+        "namespace": "demo",
+        "shared_prefix": 0
+      },
+      {
+        "arrival": 0,
+        "prompt": 16,
+        "output": 12,
+        "namespace": "demo",
+        "shared_prefix": 0
+      },
+      {
+        "arrival": 0,
+        "prompt": 16,
+        "output": 12,
+        "namespace": "demo",
+        "shared_prefix": 0
+      },
+      {
+        "arrival": 0,
+        "prompt": 16,
+        "output": 12,
+        "namespace": "demo",
+        "shared_prefix": 0
+      },
+      {
+        "arrival": 0,
+        "prompt": 16,
+        "output": 12,
+        "namespace": "demo",
+        "shared_prefix": 0
+      }
+    ],
+    "metrics": {
+      "upstream": {
+        "ticks": 35,
+        "peak_blocks": 12,
+        "processed_tokens": 293,
+        "preemptions": 5,
+        "p95_ttft": 21,
+        "p95_gap": 4,
+        "max_gap": 14,
+        "output_tokens": 96
+      },
+      "rotate": {
+        "ticks": 35,
+        "peak_blocks": 12,
+        "processed_tokens": 293,
+        "preemptions": 5,
+        "p95_ttft": 21,
+        "p95_gap": 4,
+        "max_gap": 14,
+        "output_tokens": 96
+      },
+      "rotate+burst": {
+        "ticks": 33,
+        "peak_blocks": 12,
+        "processed_tokens": 262,
+        "preemptions": 3,
+        "p95_ttft": 19,
+        "p95_gap": 2,
+        "max_gap": 4,
+        "output_tokens": 96
+      },
+      "reserve": {
+        "ticks": 38,
+        "peak_blocks": 12,
+        "processed_tokens": 216,
+        "preemptions": 0,
+        "p95_ttft": 27,
+        "p95_gap": 1,
+        "max_gap": 2,
+        "output_tokens": 96
+      },
+      "fairqueue": {
+        "ticks": 38,
+        "peak_blocks": 12,
+        "processed_tokens": 216,
+        "preemptions": 0,
+        "p95_ttft": 27,
+        "p95_gap": 1,
+        "max_gap": 2,
+        "output_tokens": 96
+      }
+    }
+  },
+  "prefix": {
+    "config": {
+      "max_num_seqs": 4,
+      "max_num_batched_tokens": 32,
+      "kvcache_block_size": 8,
+      "num_kvcache_blocks": 20,
+      "eos": -1
+    },
+    "requests": [
+      {
+        "arrival": 0,
+        "prompt": 32,
+        "output": 12,
+        "namespace": "team-0",
+        "shared_prefix": 24
+      },
+      {
+        "arrival": 0,
+        "prompt": 32,
+        "output": 12,
+        "namespace": "team-1",
+        "shared_prefix": 24
+      },
+      {
+        "arrival": 1,
+        "prompt": 32,
+        "output": 12,
+        "namespace": "team-0",
+        "shared_prefix": 24
+      },
+      {
+        "arrival": 1,
+        "prompt": 32,
+        "output": 12,
+        "namespace": "team-1",
+        "shared_prefix": 24
+      },
+      {
+        "arrival": 2,
+        "prompt": 32,
+        "output": 12,
+        "namespace": "team-0",
+        "shared_prefix": 24
+      },
+      {
+        "arrival": 2,
+        "prompt": 32,
+        "output": 12,
+        "namespace": "team-1",
+        "shared_prefix": 24
+      },
+      {
+        "arrival": 3,
+        "prompt": 32,
+        "output": 12,
+        "namespace": "team-0",
+        "shared_prefix": 24
+      },
+      {
+        "arrival": 3,
+        "prompt": 32,
+        "output": 12,
+        "namespace": "team-1",
+        "shared_prefix": 24
+      },
+      {
+        "arrival": 4,
+        "prompt": 32,
+        "output": 12,
+        "namespace": "team-0",
+        "shared_prefix": 24
+      },
+      {
+        "arrival": 4,
+        "prompt": 32,
+        "output": 12,
+        "namespace": "team-1",
+        "shared_prefix": 24
+      },
+      {
+        "arrival": 5,
+        "prompt": 32,
+        "output": 12,
+        "namespace": "team-0",
+        "shared_prefix": 24
+      },
+      {
+        "arrival": 5,
+        "prompt": 32,
+        "output": 12,
+        "namespace": "team-1",
+        "shared_prefix": 24
+      }
+    ],
+    "metrics": {
+      "upstream": {
+        "ticks": 40,
+        "peak_blocks": 20,
+        "processed_tokens": 351,
+        "preemptions": 9,
+        "p95_ttft": 2,
+        "p95_gap": 13,
+        "max_gap": 17,
+        "output_tokens": 144
+      },
+      "rotate": {
+        "ticks": 43,
+        "peak_blocks": 20,
+        "processed_tokens": 354,
+        "preemptions": 9,
+        "p95_ttft": 2,
+        "p95_gap": 6,
+        "max_gap": 23,
+        "output_tokens": 144
+      },
+      "rotate+burst": {
+        "ticks": 42,
+        "peak_blocks": 20,
+        "processed_tokens": 338,
+        "preemptions": 6,
+        "p95_ttft": 23,
+        "p95_gap": 3,
+        "max_gap": 21,
+        "output_tokens": 144
+      },
+      "reserve": {
+        "ticks": 54,
+        "peak_blocks": 15,
+        "processed_tokens": 276,
+        "preemptions": 0,
+        "p95_ttft": 38,
+        "p95_gap": 2,
+        "max_gap": 2,
+        "output_tokens": 144
+      },
+      "fairqueue": {
+        "ticks": 41,
+        "peak_blocks": 18,
+        "processed_tokens": 276,
+        "preemptions": 0,
+        "p95_ttft": 25,
+        "p95_gap": 2,
+        "max_gap": 2,
+        "output_tokens": 144
+      }
+    }
+  }
+}
