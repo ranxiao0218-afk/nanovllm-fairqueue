@@ -1,0 +1,10 @@
+{
+  "matched_ticks": {
+    "stream": 98,
+    "pressure": 35,
+    "prefix": 40
+  },
+  "random_cases": 100,
+  "random_seed": 1103,
+  "random_elapsed_ticks": 5213
+}

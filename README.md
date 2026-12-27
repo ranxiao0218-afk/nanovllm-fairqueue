@@ -57,3 +57,18 @@ from replay import Request, FairQueue, replay
 trace = [Request(0, 8, 10)] + [Request(t, 64, 1) for t in range(1, 10)]
 print(replay(trace, policy=FairQueue)["times"][0])
 ```
+
+## 基线和上游逐轮一致吗？
+
+[差分测试](compare_upstream.py) 从本地上游检出目录读取四个源码文件，核对固定版本摘要后，原样载入调度器、请求和块管理器。用相同配置对象代替依赖模型环境的配置加载，跳过 GPU 初始化。两边在同一轮到达相同的请求，使用相同的合成输出。上游没有租户字段，测试将不同租户映射为不同的前缀 token，两边都做相同映射。
+
+对照三组公开轨迹和另 100 组随机轨迹，逐轮检查阶段、请求顺序、调度量、缓存长度、块表、空闲队列和引用计数。[本次记录](results/differential.json)中未发现差异。这里只验证保留的上游基线，FairQueue 的行为变化见上表。
+
+可选验证需要 Python 3.10+、NumPy、xxhash 和 [指定上游版本](UPSTREAM.md)。本机使用 Python 3.13、NumPy 2.3.5 和 xxhash 4.1.0。
+
+```bash
+python -m pip install numpy xxhash
+git clone https://github.com/GeeeekExplorer/nano-vllm.git ../nano-reference
+git -C ../nano-reference checkout --detach bb823b3e06983d71485a8e1f23715ebd87d98ef8
+python compare_upstream.py ../nano-reference
+```
